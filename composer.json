@@ -19,9 +19,9 @@
     ],
     "require": {
         "php": "^8.2",
-        "illuminate/support": "^11.0",
-        "illuminate/database": "^11.0",
-        "nodes/core": "dev-laravel-shift-2025"
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "nodes/core": "dev-laravel-12-update"
     },
     "require-dev": {
         "phpunit/phpunit": "^9.6.7",
